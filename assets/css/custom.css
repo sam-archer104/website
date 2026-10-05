@@ -1,0 +1,9 @@
+:root {
+    /* Changes the maximum width of the main content area */
+    --max-width: 300rem; /* Default is usually 80rem (1280px) */
+}
+
+/* Optional: If you want the content grid to scale up as well */
+.max-w-full {
+    max-width: 300rem !important;
+}

@@ -12,25 +12,28 @@
 
 [[main]]
   name = "contact"
-  pageRef = "posts"
+  pageRef = "contact"
   weight = 10
 
 [[main]]
-  name = "Parent"
-  pageRef = "posts/test"
+  name = "about"
+  pageRef = "about"
   weight = 20
 
-#[[main]]
-#  name = "example sub-menu 1"
-#  parent = "Parent"
-#  pageRef = "posts"
-#  weight = 20
+[[main]]
+  name = "gallery"
+  pageRef = "gallery"
+  weight = 20
 
-#[[main]]
-#  name = "example sub-menu 2"
-#  parent = "Parent"
-#  pageRef = "posts"
-#  weight = 20
+[[main]]
+  name = "resume"
+  pageRef = "resume"
+  weight = 20
+
+[[main]]
+  name = "github🔗"
+  url = "https://github.com/sam-archer104/website"
+  weight = 20
 
 #[[subnavigation]]
 #  name = "An interesting topic"
