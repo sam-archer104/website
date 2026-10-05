@@ -2,7 +2,7 @@
 
 draft = false
 
-title = 'contact'
+title = 'about'
 
 layout = 'simple'
 
