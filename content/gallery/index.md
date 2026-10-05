@@ -21,11 +21,11 @@ my photography
 <img src="DSC_4054-2.jpg" class="grid-w33" />
 <img src="DSC_5731.jpg" class="grid-w33" />
 <img src="DSC_5914.jpg" class="grid-w33" />
-<img src="DSC_6172.jpg" class="grid-w33" />
 <img src="DSC_6435.jpg" class="grid-w33" />
 <img src="DSC_6623.jpg" class="grid-w33" />
+<img src="DSC_7073.jpg" class="grid-w33" />
 <img src="DSC_7064.jpg" class="grid-w33" />
-<img src="DSC_7107-2.jpg" class="grid-w33" />
+<img src="DSC_7107.jpg" class="grid-w33" />
 <img src="DSC_7821.jpg" class="grid-w33" />
 <img src="DSC_8013.jpg" class="grid-w33" />
 <img src="DSC_8205.jpg" class="grid-w33" />
