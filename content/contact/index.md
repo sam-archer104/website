@@ -10,5 +10,9 @@ layout = 'simple'
 
 
 
-more info coming soon!
+You can contact me at \*\*placeholder@email.com\*\*
+
+
+
+I post my photography on instagram \*\*@placeholder\*\*
 
