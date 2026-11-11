@@ -1,6 +1,6 @@
 ---
-title: "Build a site that feels unmistakably yours."
-heroCaption: "sam archer" # eyebrow above the title; defaults to the author name
+title: "Sam Archer"
+heroCaption: "" # eyebrow above the title; defaults to the author name
 heroLead: "photography and engineering"
 heroButtons:
 
