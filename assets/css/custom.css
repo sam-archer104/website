@@ -7,3 +7,8 @@
 .max-w-full {
     max-width: 300rem !important;
 }
+
+
+.max-w-prose {
+  max-width: 100% !important;
+}

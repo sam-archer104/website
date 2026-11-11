@@ -4,8 +4,6 @@ title = 'gallery'
 layout = 'simple'
 +++
 
-my photography
-
 
 
 {{< gallery >}}
