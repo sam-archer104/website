@@ -28,6 +28,12 @@ layout = 'simple'
 <img src="DSC_8013.jpg" class="grid-w33" />
 <img src="DSC_8205.jpg" class="grid-w33" />
 <img src="P1221239.jpg" class="grid-w33" />
+<img src="P1080447.jpg" class="grid-w33" />
+<img src="P1080484.jpg" class="grid-w33" />
+<img src="P1080492.jpg" class="grid-w33" />
+<img src="P1080406-2.jpg" class="grid-w33" />
+<img src="P1080425-2.jpg" class="grid-w33" />
+<img src="P1080429.jpg" class="grid-w33" />
 <img src="nikon3yellowstone (545).jpg" class="grid-w33" />
 
 {{< /gallery >}}
