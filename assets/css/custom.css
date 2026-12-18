@@ -12,3 +12,12 @@
 .max-w-prose {
   max-width: 100% !important;
 }
+
+@font-face {
+    font-family: font;
+    src: url('/fonts/Monocraft.ttf');
+}
+
+html {
+    font-family: font;
+}
